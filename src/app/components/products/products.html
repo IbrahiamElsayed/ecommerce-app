@@ -1,0 +1,16 @@
+<div class="container mt-5">
+  <div class="row">
+    @for (product of products; track product.name) {
+      <div class="col-md-3">
+        <div class="card">
+          <img [src]="product.img" class="card-img-top">
+          <div class="card-body">
+            <h5>{{product.name}}</h5>
+            <p>{{product.price}} EGP</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
